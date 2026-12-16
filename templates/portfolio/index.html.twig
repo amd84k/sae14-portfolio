@@ -1,0 +1,607 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Mon portfolio{% endblock %}
+
+{% block body %}
+    <h1>Mon portfolio de compétences</h1>
+    <p>BUT R&T – 1re année. Cliquez sur une compétence, puis sur un apprentissage critique (AC) pour consulter les ressources, l’analyse réflexive selon le modèle de Gibbs et les preuves.</p>
+    <div class="accordion" id="competences">
+<div class="accordion-item">
+<h2 class="accordion-header" id="heading-RT1">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-RT1" aria-expanded="false" aria-controls="collapse-RT1">
+        RT1  –  Administrer les réseaux et l&#x27;Internet
+    </button>
+</h2>
+<div id="collapse-RT1" class="accordion-collapse collapse" aria-labelledby="heading-RT1">
+    <div class="accordion-body">
+<p><strong>Niveau – Assister l&#x27;administrateur du réseau</strong></p><div class="accordion" id="ac-RT1">
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC11-01">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC11-01" aria-expanded="false" aria-controls="collapse-AC11-01">
+        AC11.01 – Maîtriser les lois fondamentales de l&#x27;électricité afin d&#x27;intervenir sur des équipements de réseaux et télécommunications
+    </button>
+</h3>
+<div id="collapse-AC11-01" class="accordion-collapse collapse" aria-labelledby="heading-AC11-01">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>TPR1.04 – mesures et appareils de laboratoire ; R1.04 – bases d’électricité (supports du cours).</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>J’ai abordé les grandeurs électriques, les circuits simples et l’utilisation du multimètre. Les supports présentent aussi les mesures de tension, courant et résistance, ainsi que les règles de sécurité.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Je dois rester concentré sur le choix du calibre, des bornes et du branchement de l’appareil. Les manipulations demandent de la précision.</dd>
+<dt>Évaluation</dt>
+<dd>Je comprends les principes de base et le rôle des appareils. Je dois encore consolider la réalisation des mesures sans aide.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise la loi d’Ohm, les lois des nœuds et des mailles, les unités électriques et les règles de branchement du voltmètre et de l’ampèremètre.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris à distinguer tension, courant et résistance, à choisir le branchement adapté et à tenir compte des consignes de sécurité.</dd>
+<dt>Plan d’action</dt>
+<dd>Refaire un exercice de mesure de tension, courant et résistance ; vérifier systématiquement le calibre, les bornes et le branchement avant chaque mesure.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC11-02">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC11-02" aria-expanded="false" aria-controls="collapse-AC11-02">
+        AC11.02 – Comprendre l&#x27;architecture et les fondements des systèmes numériques, les principes du codage de l&#x27;information, des communications et de l&#x27;Internet
+    </button>
+</h3>
+<div id="collapse-AC11-02" class="accordion-collapse collapse" aria-labelledby="heading-AC11-02">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.01b et R1.01c – réseaux d’entreprise et adressage ; R1.02 – analyse de trames, Scapy et IPv6 ; R1.03 – réseaux locaux ; R1.06 – architecture des équipements.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>J’ai étudié les bases d’un système numérique et des communications : adresses MAC et IP, IPv4/IPv6, trames Ethernet, protocoles ARP, ICMP, TCP et DNS. Les TP d’analyse de trames et Scapy permettent d’observer les échanges.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Les notions sont nombreuses et parfois difficiles à relier entre elles. Les captures deviennent plus compréhensibles quand je les analyse protocole par protocole.</dd>
+<dt>Évaluation</dt>
+<dd>Je sais expliquer plusieurs notions de base, mais l’analyse complète d’une communication et l’interprétation de tous les champs demandent encore de l’entraînement.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise les couches réseau, les adresses MAC/IP, les protocoles de communication et l’encapsulation des données.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris à distinguer une adresse MAC, une adresse IP et un port, à reconnaître le rôle d’ARP, ICMP, TCP et DNS et à observer les paquets avec Wireshark ou Scapy.</dd>
+<dt>Plan d’action</dt>
+<dd>Reprendre une capture Wireshark et décrire, pour chaque paquet utile, le protocole, la source, la destination et le rôle des champs importants.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC11-03">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC11-03" aria-expanded="false" aria-controls="collapse-AC11-03">
+        AC11.03 – Configurer les fonctions de base du réseau local
+    </button>
+</h3>
+<div id="collapse-AC11-03" class="accordion-collapse collapse" aria-labelledby="heading-AC11-03">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.01b / R1.01c – adressage et réseaux d’entreprise ; R1.03 – commutation, VLAN, trunk et Spanning Tree.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>Dans les TP et exercices, on travaille sur l’adressage IP, les équipements réseau et la configuration de commutateurs. Les supports R1.03 présentent notamment les VLAN, les ports access et trunk et les vérifications en ligne de commande.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>La configuration demande de suivre une méthode précise. Je peux me perdre dans les modes de commande ou oublier une vérification.</dd>
+<dt>Évaluation</dt>
+<dd>Je peux suivre une procédure guidée pour mettre en place une configuration simple. Je dois encore être plus autonome pour repérer et corriger une erreur.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise l’adressage IPv4, le masque, la passerelle, les VLAN, les ports access/trunk et les commandes de vérification Cisco.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris à configurer les paramètres de base d’un réseau local et à vérifier la configuration avec des commandes comme show vlan et show running-config.</dd>
+<dt>Plan d’action</dt>
+<dd>Refaire un scénario Packet Tracer sans suivre le corrigé : configurer les adresses IP, créer un VLAN, affecter les ports, tester avec ping et vérifier la configuration.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC11-04">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC11-04" aria-expanded="false" aria-controls="collapse-AC11-04">
+        AC11.04 – Maîtriser les rôles et les principes fondamentaux des systèmes d&#x27;exploitation afin d&#x27;interagir avec ceux-ci pour la configuration et l&#x27;administration des réseaux et services fournis
+    </button>
+</h3>
+<div id="collapse-AC11-04" class="accordion-collapse collapse" aria-labelledby="heading-AC11-04">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.08 – bases des systèmes d’exploitation (Ubuntu/Linux) ; R1.09 – environnement de développement Web, en complément.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>J’ai abordé l’utilisation d’un système Linux : navigation dans l’arborescence, création et gestion de fichiers et dossiers, droits et commandes du terminal. J’ai également commencé à installer l’environnement nécessaire au TP Web.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Le terminal peut être intimidant au début, surtout lorsqu’une commande échoue. La répétition des commandes m’aide à mieux comprendre leur effet.</dd>
+<dt>Évaluation</dt>
+<dd>Je sais utiliser les commandes courantes avec un support ou un rappel. Je dois encore mémoriser les commandes et comprendre davantage les droits et processus.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise les notions de système d’exploitation, répertoires, chemins absolus/relatifs, droits Linux et ligne de commande.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris à me déplacer dans les dossiers, créer/copier/déplacer des fichiers et consulter les droits avec les commandes Linux.</dd>
+<dt>Plan d’action</dt>
+<dd>Réaliser une petite manipulation Linux sans fiche : créer une arborescence, modifier un fichier avec nano, copier/déplacer un élément et vérifier ses droits.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC11-05">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC11-05" aria-expanded="false" aria-controls="collapse-AC11-05">
+        AC11.05 – Savoir identifier les dysfonctionnements du réseau local
+    </button>
+</h3>
+<div id="collapse-AC11-05" class="accordion-collapse collapse" aria-labelledby="heading-AC11-05">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.01b / R1.01c – adressage ; R1.02 – analyse de trames et Scapy ; R1.03 – réseaux locaux, commutation et VLAN.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>Les cours et TP abordent le diagnostic d’une communication : vérifier l’adressage, la passerelle, la connectivité avec ping, la table ARP et les trames échangées.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Je trouve le diagnostic plus difficile lorsqu’il y a plusieurs causes possibles. Il faut avancer étape par étape et ne pas modifier plusieurs paramètres en même temps.</dd>
+<dt>Évaluation</dt>
+<dd>Je connais une première méthode de vérification, mais je dois encore gagner en rapidité et en autonomie pour identifier l’origine d’une panne.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise l’adresse IP, le masque, la passerelle, ARP, ICMP, les VLAN et l’observation des trames.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris à commencer par les vérifications simples : connexion physique, configuration IP, passerelle, ping et table ARP, puis à approfondir avec une capture.</dd>
+<dt>Plan d’action</dt>
+<dd>M’entraîner sur trois pannes simulées : mauvaise adresse IP, mauvaise passerelle et problème de VLAN ; noter les tests réalisés et leur résultat.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC11-06">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC11-06" aria-expanded="false" aria-controls="collapse-AC11-06">
+        AC11.06 – Installer un poste client, expliquer la procédure mise en place
+    </button>
+</h3>
+<div id="collapse-AC11-06" class="accordion-collapse collapse" aria-labelledby="heading-AC11-06">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.08 – systèmes d’exploitation ; R1.09 – installation d’un environnement Web (à rapprocher de la procédure exacte d’installation d’un poste client).</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>Les documents retrouvés me permettent de décrire l’utilisation d’Ubuntu et l’installation d’outils nécessaires au développement Web. Je n’ai pas identifié de preuve suffisamment précise d’une installation complète de poste client dans les supports consultés.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Je suis plus à l’aise lorsque la procédure est découpée en étapes. Je dois encore apprendre à expliquer clairement chaque étape et à vérifier le résultat final.</dd>
+<dt>Évaluation</dt>
+<dd>Les bases d’utilisation d’un système sont abordées, mais la compétence d’installation complète d’un poste client reste à documenter avec un TP ou une capture adaptée.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise les notions de système d’exploitation, installation d’outils, configuration de l’environnement et vérification du fonctionnement.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai compris qu’une installation ne se limite pas à lancer un programme : il faut préparer l’environnement, suivre une procédure et contrôler le résultat.</dd>
+<dt>Plan d’action</dt>
+<dd>Retrouver le TP exact d’installation du poste client, refaire la procédure et conserver des captures des étapes et des vérifications.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-synth-RT1">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-synth-RT1" aria-expanded="false" aria-controls="collapse-synth-RT1">
+        Synthèse de la compétence RT1
+    </button>
+</h3>
+<div id="collapse-synth-RT1" class="accordion-collapse collapse" aria-labelledby="heading-synth-RT1">
+    <div class="accordion-body">
+<h4 class="h5">Bilan global de la compétence</h4><p>À ce stade, je sais reconnaître les éléments de base d’un réseau (adresse IP, MAC, masque, passerelle) et utiliser des commandes simples pour vérifier une connexion. Avec un guidage, je peux suivre une configuration de réseau local et comprendre les bases des VLAN. Je dois encore progresser dans le diagnostic complet d’une panne et dans l’autonomie sur les configurations Cisco.</p>
+<h4 class="h5">Auto-évaluation calculée (moyenne des AC) — commentaire</h4><p>La moyenne calculée dépendra des niveaux que je renseignerai dans les feuilles de preuve. Elle ne sera pas encore représentative tant que toutes les AC ne seront pas évaluées et accompagnées d’une preuve.</p>
+<h4 class="h5">AC à retravailler (point faible)</h4><p>Je dois surtout retravailler AC11.03 et AC11.05 : réaliser une configuration de commutateur sans modèle, puis diagnostiquer une panne en justifiant chaque test. Je dois aussi compléter AC11.06 avec une procédure réelle d’installation de poste client.</p>
+<h4 class="h5">Lien avec le projet professionnel</h4><p>Cette compétence est directement liée à mon intérêt pour l’administration des systèmes et réseaux et la cybersécurité. Savoir configurer, maintenir et dépanner un réseau constitue une base pour travailler dans ces domaines.</p>
+<h4 class="h5">Auto-évaluation globale de la compétence (ressenti personnel, 1 = débutant → 4 = autonome) — Justifiez votre choix dans la cellule à droite</h4><p>Mon ressenti est encore celui d’un niveau en progression : je comprends les notions principales, mais j’ai besoin de pratique guidée pour certaines configurations et pour le diagnostic. Je dois choisir mon niveau de 1 à 4 après avoir renseigné les preuves individuelles.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="heading-RT2">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-RT2" aria-expanded="false" aria-controls="collapse-RT2">
+        RT2  –  Connecter les entreprises et les usagers
+    </button>
+</h2>
+<div id="collapse-RT2" class="accordion-collapse collapse" aria-labelledby="heading-RT2">
+    <div class="accordion-body">
+<p><strong>Niveau – Découvrir les transmissions et la ToIP</strong></p><div class="accordion" id="ac-RT2">
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC12-01">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC12-01" aria-expanded="false" aria-controls="collapse-AC12-01">
+        AC12.01 – Mesurer et analyser les signaux
+    </button>
+</h3>
+<div id="collapse-AC12-01" class="accordion-collapse collapse" aria-labelledby="heading-AC12-01">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>TPR1.04 – signaux et mesures à l’oscilloscope ; R1.13 – fonctions et trigonométrie.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>J’ai abordé les signaux périodiques et leur représentation. Les supports de laboratoire présentent les mesures de période, fréquence, valeur moyenne et valeur crête-à-crête ; R1.13 apporte les outils mathématiques liés aux fonctions et à la trigonométrie.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Les notions de période et de fréquence sont compréhensibles, mais les lectures de courbes et les calculs peuvent me demander du temps.</dd>
+<dt>Évaluation</dt>
+<dd>Je connais les grandeurs à mesurer et la relation entre période et fréquence. Je dois encore m’entraîner à lire précisément un signal sur un oscilloscope.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise la représentation temporelle, les échelles V/div et s/div, la période T, la fréquence f et la relation f = 1/T.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris à relier un signal à ses caractéristiques temporelles et à calculer sa fréquence à partir de sa période.</dd>
+<dt>Plan d’action</dt>
+<dd>Faire un exercice de lecture d’oscilloscope : mesurer le nombre de divisions, calculer T puis f, et vérifier les unités.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC12-02">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC12-02" aria-expanded="false" aria-controls="collapse-AC12-02">
+        AC12.02 – Caractériser des systèmes de transmissions élémentaires et découvrir la modélisation mathématique de leur fonctionnement
+    </button>
+</h3>
+<div id="collapse-AC12-02" class="accordion-collapse collapse" aria-labelledby="heading-AC12-02">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.13 – fonctions et trigonométrie ; TPR1.04 – signaux alternatifs et mesures.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>Les cours de mathématiques abordent les fonctions, leur domaine de définition, leur image, leur périodicité et les fonctions trigonométriques. Ces notions servent à décrire et modéliser des signaux.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>C’est un point qui me demande un effort important, notamment les calculs et la manipulation des formules. Je dois reprendre les bases progressivement.</dd>
+<dt>Évaluation</dt>
+<dd>Je commence à reconnaître les notions et les formules principales, mais je ne suis pas encore assez régulier pour résoudre seul tous les exercices.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise les fonctions, le sinus, le cosinus, la tangente, les radians, la périodicité et les relations trigonométriques.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris à déterminer un domaine de définition, lire une fonction et utiliser les principales valeurs remarquables et identités trigonométriques.</dd>
+<dt>Plan d’action</dt>
+<dd>Reprendre les exercices R1.13 dans l’ordre : domaines de définition, lecture graphique, parité/périodicité, puis valeurs et formules trigonométriques.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC12-03">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC12-03" aria-expanded="false" aria-controls="collapse-AC12-03">
+        AC12.03 – Déployer des supports de transmission
+    </button>
+</h3>
+<div id="collapse-AC12-03" class="accordion-collapse collapse" aria-labelledby="heading-AC12-03">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.05 – supports de transmission et câblage ; SAÉ1.03 – mesures Wi-Fi, devis de matériel passif et recette cuivre.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>Les supports présentent le câblage Ethernet sur paires torsadées, les normes T568A/T568B, la fibre optique et le contrôle de liens cuivre avec CableIQ. La SAÉ1.03 prévoit aussi une qualification de liens et un repérage sur plan.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>La partie pratique permet de mieux comprendre les supports physiques. Il faut être soigneux lors du câblage et du contrôle.</dd>
+<dt>Évaluation</dt>
+<dd>Je connais les étapes et les précautions principales. Je dois conserver une preuve ciblée d’une réalisation ou d’une mesure effectivement effectuée.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise les caractéristiques du cuivre et de la fibre, les connecteurs, le repérage des liens, les règles de câblage et les résultats de recette.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris à distinguer les supports de transmission et à comprendre pourquoi un lien doit être repéré, testé et documenté.</dd>
+<dt>Plan d’action</dt>
+<dd>Ajouter une photo de câblage ou un extrait de résultat CableIQ réalisé en TP, puis expliquer le contrôle effectué et le résultat obtenu.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC12-04">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC12-04" aria-expanded="false" aria-controls="collapse-AC12-04">
+        AC12.04 – Connecter les systèmes de ToIP
+    </button>
+</h3>
+<div id="collapse-AC12-04" class="accordion-collapse collapse" aria-labelledby="heading-AC12-04">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>Support de cours/TP ToIP : à compléter. Aucun document ToIP précis n’a été identifié dans les fichiers consultés.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>L’apprentissage critique porte sur la connexion de systèmes de téléphonie sur IP. Les documents actuellement retrouvés ne permettent pas de décrire une manipulation ToIP précise sans risquer d’inventer une activité.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Je ne peux pas encore évaluer correctement cette partie à partir des preuves disponibles.</dd>
+<dt>Évaluation</dt>
+<dd>Compétence à documenter : il manque le support de cours ou le TP ToIP et une preuve de configuration ou de test.</dd>
+<dt>Analyse</dt>
+<dd>Les savoirs mobilisés devront être précisés à partir du cours/TP ToIP réellement suivi.</dd>
+<dt>Conclusion</dt>
+<dd>À compléter après récupération du support et réalisation de la manipulation demandée.</dd>
+<dt>Plan d’action</dt>
+<dd>Ajouter le cours ou TP ToIP, puis conserver une capture de la configuration et du test d’appel ou de connexion demandé.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC12-05">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC12-05" aria-expanded="false" aria-controls="collapse-AC12-05">
+        AC12.05 – Communiquer avec un tiers (client, collaborateur...) et adapter son discours et sa langue à son interlocuteur
+    </button>
+</h3>
+<div id="collapse-AC12-05" class="accordion-collapse collapse" aria-labelledby="heading-AC12-05">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.15 – organisation du travail, travail en équipe, pilotage et reporting ; SAÉ1.03 – documents techniques et présentation des résultats.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>Les supports R1.15 abordent la répartition des tâches, le planning, le suivi de l’avancement, le reporting et le retour d’expérience. La SAÉ1.03 prévoit des documents techniques et des présentations.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Je dois faire attention à expliquer les informations de manière claire et adaptée aux personnes qui les reçoivent. La prise de parole et l’anglais restent des points à travailler.</dd>
+<dt>Évaluation</dt>
+<dd>Je sais qu’un résultat technique doit être présenté et expliqué. Il faut encore documenter une situation réelle de communication et préciser ce que j’ai personnellement présenté.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise le vocabulaire technique, la structuration d’un compte rendu, la répartition des tâches et l’adaptation du niveau de détail à l’interlocuteur.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris qu’il ne suffit pas d’obtenir un résultat : il faut aussi le rendre compréhensible, justifier les choix et communiquer l’avancement.</dd>
+<dt>Plan d’action</dt>
+<dd>Préparer une explication orale de deux minutes sur un TP, avec objectif, méthode, résultat et conclusion ; demander un retour sur la clarté.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-synth-RT2">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-synth-RT2" aria-expanded="false" aria-controls="collapse-synth-RT2">
+        Synthèse de la compétence RT2
+    </button>
+</h3>
+<div id="collapse-synth-RT2" class="accordion-collapse collapse" aria-labelledby="heading-synth-RT2">
+    <div class="accordion-body">
+<h4 class="h5">Bilan global de la compétence</h4><p>Je sais reconnaître les principales caractéristiques d’un signal et utiliser les notions de période et de fréquence. Je commence à relier les fonctions et la trigonométrie à l’étude des transmissions. En revanche, les mesures précises et les calculs mathématiques demandent encore de l’entraînement. La partie ToIP reste à documenter avec le support correspondant.</p>
+<h4 class="h5">Auto-évaluation calculée (moyenne des AC) — commentaire</h4><p>La moyenne ne sera fiable que lorsque les feuilles AC12.01 à AC12.05 auront reçu une auto-évaluation et des preuves. AC12.04 ne peut pas être évalué correctement tant que le TP ou cours ToIP n’a pas été ajouté.</p>
+<h4 class="h5">AC à retravailler (point faible)</h4><p>AC12.02 est à retravailler en priorité pour consolider les fonctions et les formules utiles à la modélisation des signaux. AC12.04 est à compléter dès que le support ToIP est disponible. Pour AC12.03, je dois ajouter une preuve pratique ciblée de câblage ou de recette cuivre.</p>
+<h4 class="h5">Lien avec le projet professionnel</h4><p>Les transmissions et les supports physiques sont au cœur des réseaux et télécommunications. Cette compétence me sera utile pour comprendre les infrastructures, installer des liaisons et intervenir sur des équipements réseau.</p>
+<h4 class="h5">Auto-évaluation globale de la compétence (ressenti personnel, 1 = débutant → 4 = autonome) — Justifiez votre choix dans la cellule à droite</h4><p>Je me situe en phase d’apprentissage : je comprends les notions de base, mais je dois encore pratiquer les mesures, les calculs et les manipulations techniques. Le niveau de 1 à 4 est à confirmer après avoir rempli les feuilles de preuve.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h2 class="accordion-header" id="heading-RT3">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-RT3" aria-expanded="false" aria-controls="collapse-RT3">
+        RT3  –  Créer des outils et des applications informatiques pour les R&amp;T
+    </button>
+</h2>
+<div id="collapse-RT3" class="accordion-collapse collapse" aria-labelledby="heading-RT3">
+    <div class="accordion-body">
+<p><strong>Niveau – S&#x27;intégrer dans un service informatique</strong></p><div class="accordion" id="ac-RT3">
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC13-01">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC13-01" aria-expanded="false" aria-controls="collapse-AC13-01">
+        AC13.01 – Utiliser un système informatique et ses outils
+    </button>
+</h3>
+<div id="collapse-AC13-01" class="accordion-collapse collapse" aria-labelledby="heading-AC13-01">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.08 – Ubuntu/Linux et terminal ; R1.09 – installation et utilisation d’un environnement Web/Symfony.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>J’ai utilisé des outils informatiques dans les activités de système et de développement : terminal Linux, gestion de fichiers, éditeur de texte et installation des outils nécessaires au TP Symfony.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Je progresse lorsque je peux tester directement les commandes. Les erreurs d’installation peuvent être frustrantes, mais elles m’aident à comprendre l’environnement.</dd>
+<dt>Évaluation</dt>
+<dd>Je sais réaliser certaines manipulations avec un guide. Je dois encore mieux organiser mon environnement et résoudre les erreurs sans dépendre systématiquement de l’aide.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise les commandes Linux, les chemins, les fichiers, les éditeurs et les outils d’installation de l’environnement de développement.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris à utiliser un terminal et à préparer un environnement logiciel pour travailler sur un projet.</dd>
+<dt>Plan d’action</dt>
+<dd>Refaire une installation propre dans un environnement de test et rédiger une courte procédure avec les commandes et les vérifications.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC13-02">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC13-02" aria-expanded="false" aria-controls="collapse-AC13-02">
+        AC13.02 – Lire, exécuter, corriger et modifier un programme
+    </button>
+</h3>
+<div id="collapse-AC13-02" class="accordion-collapse collapse" aria-labelledby="heading-AC13-02">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.07 – programmation en C et Python ; TD/TP de programmation, notamment TP3 et TP4.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>Les exercices abordent la lecture et l’écriture de petits programmes en Python et en C : affichage de caractères ASCII, calculs, conditions, boucles, saisies et validation de valeurs.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Je suis encore en phase d’apprentissage. Comprendre chaque ligne et repérer une erreur peut prendre du temps, surtout en C.</dd>
+<dt>Évaluation</dt>
+<dd>Je peux suivre et modifier des programmes simples avec explications. Je dois progresser pour corriger seul les erreurs et tester les cas limites.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise les variables, types, entrées/sorties, conditions, boucles, fonctions et opérateurs propres à Python et au C.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris à lire un programme étape par étape, à comprendre les différences de syntaxe entre Python et C et à vérifier le comportement avec des exemples.</dd>
+<dt>Plan d’action</dt>
+<dd>Reprendre un exercice déjà corrigé, masquer la correction, expliquer chaque ligne puis modifier une condition et tester plusieurs entrées.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC13-03">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC13-03" aria-expanded="false" aria-controls="collapse-AC13-03">
+        AC13.03 – Traduire un algorithme, dans un langage et pour un environnement donné
+    </button>
+</h3>
+<div id="collapse-AC13-03" class="accordion-collapse collapse" aria-labelledby="heading-AC13-03">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.07 – algorithmique, C et Python ; TD/TP de programmation et exercices traduits dans les deux langages.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>Les exercices demandent de transformer une consigne en étapes logiques, puis de produire une solution en Python et en C. Les TP3/TP4 comprennent notamment des boucles, des conditions et des calculs.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Passer de l’énoncé au raisonnement puis au code est la partie la plus difficile. Une fois l’algorithme compris, la traduction devient plus accessible.</dd>
+<dt>Évaluation</dt>
+<dd>Je commence à savoir décomposer un problème simple, mais je dois encore m’entraîner à construire la solution sans modèle.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise l’analyse de l’énoncé, les variables, les conditions, les boucles et la correspondance entre instructions algorithmiques, Python et C.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris qu’il faut d’abord comprendre le problème et organiser les étapes avant de commencer à coder.</dd>
+<dt>Plan d’action</dt>
+<dd>Pour chaque exercice, écrire d’abord les étapes en pseudo-code, puis programmer en Python, puis traduire en C et tester les mêmes cas.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC13-04">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC13-04" aria-expanded="false" aria-controls="collapse-AC13-04">
+        AC13.04 – Connaître l&#x27;architecture et les technologies d&#x27;un site Web
+    </button>
+</h3>
+<div id="collapse-AC13-04" class="accordion-collapse collapse" aria-labelledby="heading-AC13-04">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.09 – fonctionnement du Web : client/serveur, HTTP/HTTPS, DNS, HTML, CSS, responsive design et introduction à Symfony.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>J’ai étudié le fonctionnement d’un site Web, les échanges client-serveur, le rôle du DNS, la structure HTML, la mise en forme CSS et l’adaptation aux écrans. J’ai commencé à préparer l’environnement du TP Symfony.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Les notions deviennent plus claires quand je relie chaque technologie à son rôle. La mise en place de l’environnement nécessite de suivre les consignes précisément.</dd>
+<dt>Évaluation</dt>
+<dd>Je peux expliquer les rôles principaux de HTML, CSS, DNS et Symfony. Je dois encore pratiquer pour construire et expliquer un site complet.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise les notions HTTP/HTTPS, client/serveur, DNS, HTML, CSS, Flexbox, Grid, media queries, PHP et framework Symfony.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris à distinguer la structure d’une page, son apparence et le traitement côté serveur, ainsi que le rôle de Symfony dans une application Web.</dd>
+<dt>Plan d’action</dt>
+<dd>Créer une petite page HTML/CSS responsive, puis expliquer le trajet d’une requête entre navigateur, serveur et application.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC13-05">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC13-05" aria-expanded="false" aria-controls="collapse-AC13-05">
+        AC13.05 – Choisir les mécanismes de gestion de données adaptés au développement de l&#x27;outil et argumenter ses choix
+    </button>
+</h3>
+<div id="collapse-AC13-05" class="accordion-collapse collapse" aria-labelledby="heading-AC13-05">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.09 – introduction à Symfony/PHP et notions de base de données. Les supports retrouvés ne montrent pas encore un exercice complet de choix et de justification d’un mécanisme de stockage.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>Le cours présente le rôle d’une base de données dans une application Web et la place possible de celle-ci dans une application Symfony. Je n’ai pas encore de preuve ciblée d’un choix de modèle ou de mécanisme de gestion de données.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Cette partie reste moins concrète pour moi tant que je n’ai pas réalisé un exercice de conception ou de manipulation de données.</dd>
+<dt>Évaluation</dt>
+<dd>Je peux expliquer le rôle général d’une base de données, mais je ne peux pas encore démontrer que je sais choisir et justifier seul une solution adaptée.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise pour l’instant les notions de données persistantes, application Web, PHP/Symfony et échanges entre application et base de données.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai compris qu’une application peut avoir besoin de stocker durablement des informations et que ce choix doit correspondre à son usage.</dd>
+<dt>Plan d’action</dt>
+<dd>Demander ou retrouver le TP de base de données/Symfony, réaliser une petite manipulation et justifier le choix du stockage à partir des besoins.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-AC13-06">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-AC13-06" aria-expanded="false" aria-controls="collapse-AC13-06">
+        AC13.06 – S&#x27;intégrer dans un environnement propice au développement et au travail collaboratif
+    </button>
+</h3>
+<div id="collapse-AC13-06" class="accordion-collapse collapse" aria-labelledby="heading-AC13-06">
+    <div class="accordion-body">
+<h4 class="h5">Ressources / SAE</h4>
+<p>R1.15 – organisation du travail, planning, travail en équipe, pilotage et reporting ; R1.09 – environnement de développement.</p>
+<h4 class="h5">Preuve</h4>
+<p>À déposer : aucune preuve ni note de niveau n’est renseignée dans le classeur actuel.</p>
+<h4 class="h5">Analyse réflexive – modèle de Gibbs</h4>
+<dl>
+<dt>Expérience</dt>
+<dd>Les supports R1.15 abordent l’organisation collective, la répartition des tâches, le suivi et le retour d’expérience. Les activités de développement demandent aussi de préparer un environnement de travail fonctionnel.</dd>
+<dt>Sentiments / ressenti</dt>
+<dd>Je dois prendre l’habitude de communiquer sur mon avancement et de demander de l’aide de manière précise lorsqu’un problème bloque le travail.</dd>
+<dt>Évaluation</dt>
+<dd>Je connais les principes d’organisation et de suivi, mais je dois apporter une preuve concrète de collaboration et mieux documenter ma contribution personnelle.</dd>
+<dt>Analyse</dt>
+<dd>Je mobilise la planification, la répartition des rôles, le suivi des tâches, le reporting et l’utilisation des outils de travail.</dd>
+<dt>Conclusion</dt>
+<dd>J’ai appris qu’un travail technique se réalise aussi avec une organisation, une communication et un suivi des tâches.</dd>
+<dt>Plan d’action</dt>
+<dd>Pour le prochain travail en groupe, noter les tâches qui me sont confiées, les échéances, les échanges et le résultat de ma contribution ; joindre un extrait autorisé.</dd>
+</dl>
+</div>
+</div>
+</div>
+<div class="accordion-item">
+<h3 class="accordion-header" id="heading-synth-RT3">
+    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-synth-RT3" aria-expanded="false" aria-controls="collapse-synth-RT3">
+        Synthèse de la compétence RT3
+    </button>
+</h3>
+<div id="collapse-synth-RT3" class="accordion-collapse collapse" aria-labelledby="heading-synth-RT3">
+    <div class="accordion-body">
+<h4 class="h5">Bilan global de la compétence</h4><p>Je sais utiliser des outils informatiques de base et je commence à préparer un environnement de développement Web. Je peux lire et comprendre des programmes simples avec de l’aide, puis les traduire entre Python et C sur des exercices guidés. Je dois encore gagner en autonomie pour corriger du code, développer une application et justifier les choix de gestion des données.</p>
+<h4 class="h5">Auto-évaluation calculée (moyenne des AC) — commentaire</h4><p>La moyenne sera à interpréter avec prudence : les AC de programmation et de Web ne sont pas tous évalués par une preuve pratique complète. Il faudra notamment documenter les manipulations de code et le travail sur les données.</p>
+<h4 class="h5">AC à retravailler (point faible)</h4><p>AC13.02 et AC13.03 sont à retravailler pour être capable de lire, corriger et écrire un programme sans reprendre directement la correction. AC13.05 doit être complété par un exercice réel de stockage de données. AC13.06 doit être illustré par une preuve de contribution à un travail collectif.</p>
+<h4 class="h5">Lien avec le projet professionnel</h4><p>Cette compétence correspond à mon intérêt pour l’informatique, la cybersécurité et l’administration des systèmes et réseaux. Savoir utiliser des outils, comprendre du code et connaître les technologies Web est utile pour évoluer dans un service informatique.</p>
+<h4 class="h5">Auto-évaluation globale de la compétence (ressenti personnel, 1 = débutant → 4 = autonome) — Justifiez votre choix dans la cellule à droite</h4><p>Je suis encore en progression sur la programmation et le développement Web. Je comprends mieux les bases avec des exemples détaillés, mais je dois refaire les exercices seul pour vérifier mon autonomie. Je choisirai mon niveau de 1 à 4 après avoir ajouté les preuves individuelles.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+    </div>
+{% endblock %}

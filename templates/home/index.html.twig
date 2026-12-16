@@ -3,9 +3,35 @@
 {% block title %}Accueil{% endblock %}
 
 {% block body %}
-<div class="container mt-5">
-    <h1>Bonjour, je suis OUARED Ahmed </h1>
-    <p>Groupe TP : B1</p>
-    <p>Étudiant en BUT Réseaux et Télécommunications.</p>
-</div>
+
+    <h1>Bienvenue sur mon portfolio</h1>
+
+    <p>
+        Je m'appelle Ahmed OUARED et je suis originaire
+        d'Avignon. Je suis actuellement en première année
+        de BUT Réseaux et Télécommunications à l'IUT de Roanne.
+    </p>
+
+    <p>
+        Avant d'intégrer cette formation, j'ai obtenu
+        un bac professionnel CIEL au lycée Philippe
+        de Girard.
+    </p>
+
+    <p>
+        Je m'intéresse aux réseaux informatiques,
+        à la virtualisation et à l'administration systèmes.
+        J'aimerais travailler comme technicien réseaux,
+        puis évoluer vers le métier d'administrateur
+        systèmes et réseaux.
+    </p>
+
+    <a href="{{ path('app_cv') }}" class="btn btn-primary">
+        Mon CV
+    </a>
+
+    <a href="{{ path('app_portfolio') }}" class="btn btn-secondary">
+        Mon portfolio
+    </a>
+
 {% endblock %}

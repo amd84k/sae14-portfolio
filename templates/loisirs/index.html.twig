@@ -1,0 +1,41 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Mes loisirs{% endblock %}
+
+{% block body %}
+
+    <h1>Mes loisirs</h1>
+
+    <h2>L'horlogerie</h2>
+
+    <p>
+        Je suis aussi passionné par l'horlogerie. J'ai déjà assemblé moi-même plusieurs montres à mouvement mécanique, que je revendais ensuite. C'est une activité qui demande pas mal de patience, de précision et de minutie pour manipuler les petites pièces. Avec les cours cette année, j'ai dû mettre ça un peu en pause par manque de temps, mais j'espère pouvoir m'y remettre dès que j'aurai un peu plus de temps libre.
+    </p>
+
+    <div class="d-flex justify-content-center flex-wrap gap-3 mb-4">
+
+        <img src="{{ asset('imges_montres/montre-1.jpg') }}"
+             width="220"
+             class="img-fluid rounded"
+             alt="Montre assemblée">
+
+        <img src="{{ asset('imges_montres/montre-2.jpg') }}"
+             width="220"
+             class="img-fluid rounded"
+             alt="Mouvement de la montre">
+
+    </div>
+
+    <h2>Les jeux vidéo</h2>
+
+    <p>
+        J'aime aussi beaucoup les jeux vidéo, c'est un bon moyen pour moi de me détendre après les cours et de passer du temps avec mes potes en ligne. J'y joue surtout sur mon temps libre le week-end sur des jeux compétitifs. Ça me permet de décompresser.
+    </p>
+
+    <h2>Le sport</h2>
+
+    <p>
+        J'aime bien faire du sport, surtout l'escalade avec le SUAPS de l'université. Avant de grimper, je passais souvent à la salle de musculation pour m'échauffer et travailler un peu le physique. J'ai fait une pause ces derniers temps, mais je compte reprendre bientôt pour me remettre dans le rythme.
+    </p>
+
+{% endblock %}
